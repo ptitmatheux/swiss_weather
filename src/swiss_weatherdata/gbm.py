@@ -1,4 +1,3 @@
-import os
 import pandas as pd
 from datetime import datetime, date, time
 
@@ -249,7 +248,7 @@ def _get_smn_data(sta, granularity, past_type=None, historical_period=None):
     else:
         url_suffix = url_suffix_base
 
-    url = os.path.join(BASE_URL_SMN, sta.lower(), url_suffix + '.csv')
+    url = f"{BASE_URL_SMN}/{sta.lower()}/{url_suffix}.csv"
     #print(url)
 
     try:
@@ -307,7 +306,7 @@ def _get_nbcn_data(sta, granularity, past_type=None):
     else:
         url_suffix = url_suffix_base
 
-    url = os.path.join(BASE_URL_NBCN, sta.lower(), url_suffix + '.csv')
+    url = f"{BASE_URL_NBCN}/{sta.lower()}/{url_suffix}.csv"
     #print(url)
 
     try:
