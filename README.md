@@ -131,7 +131,7 @@ df = gbm.get_smn_measures(
 df = gbm.get_nbcn_measures(
     sta='GVE',
     parameters=['th9120mv'],
-    beg='1983001010000',
+    beg='198301010000',
     end='202512310000'
 )
 ```
