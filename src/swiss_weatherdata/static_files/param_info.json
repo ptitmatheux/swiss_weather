@@ -1,0 +1,82 @@
+{
+    "ppn": {
+        "ECMWF":    {"suffix": "ppn",      "shortname": "TOT_PREC"},
+        "ICON-EU":  {"suffix": "tot_prec",  "shortname": "tp"},
+        "ICON-D2":  {"suffix": "tot_prec",  "shortname": "tp"},
+        "ICON-CH2": {"suffix": "ppn",       "shortname": "TOT_PREC"},
+        "ICON-CH1": {"suffix": "ppn",       "shortname": "TOT_PREC"}
+    },
+    "t2m": {
+        "ECMWF":    {"suffix": "t2m",  "shortname": "T_2M"},
+        "ICON-EU":  {"suffix": "t_2m", "shortname": "t2m"},
+        "ICON-D2":  {"suffix": "t_2m", "shortname": "t2m"},
+        "ICON-CH2": {"suffix": "t2m",  "shortname": "T_2M"},
+        "ICON-CH1": {"suffix": "t2m",  "shortname": "T_2M"}
+    },
+    "td2m": {
+        "ECMWF":    {"suffix": "td2m", "shortname": "TD_2M"},
+        "ICON-CH2": {"suffix": "td2m", "shortname": "TD_2M"},
+        "ICON-CH1": {"suffix": "td2m", "shortname": "TD_2M"}
+    },
+    "tcc": {
+        "ECMWF":    {"suffix": "tcc",  "shortname": "CLCT"},
+        "ICON-EU":  {"suffix": "clct", "shortname": "CLCT"},
+        "ICON-D2":  {"suffix": "clct", "shortname": "CLCT"},
+        "ICON-CH2": {"suffix": "tcc",  "shortname": "CLCT"},
+        "ICON-CH1": {"suffix": "tcc",  "shortname": "CLCT"}
+    },
+    "hcc": {
+        "ICON-EU":  {"suffix": "clch", "shortname": "ccl"},
+        "ICON-D2":  {"suffix": "clch", "shortname": "ccl"},
+        "ICON-CH2": {"suffix": "hcc",  "shortname": "CLCH"},
+        "ICON-CH1": {"suffix": "hcc",  "shortname": "CLCH"}
+    },
+    "mcc": {
+        "ICON-EU":  {"suffix": "clcm", "shortname": "ccl"},
+        "ICON-D2":  {"suffix": "clcm", "shortname": "ccl"},
+        "ICON-CH2": {"suffix": "mcc",  "shortname": "CLCM"},
+        "ICON-CH1": {"suffix": "mcc",  "shortname": "CLCM"}
+    },
+    "lcc": {
+        "ICON-EU":  {"suffix": "clcl", "shortname": "ccl"},
+        "ICON-D2":  {"suffix": "clcl", "shortname": "ccl"},
+        "ICON-CH2": {"suffix": "lcc",  "shortname": "CLCL"},
+        "ICON-CH1": {"suffix": "lcc",  "shortname": "CLCL"}
+    },
+    "u10m": {
+        "ECMWF":    {"suffix": "w10m",  "shortname": "U_10M"},
+        "ICON-EU":  {"suffix": "u_10m", "shortname": "u10"},
+        "ICON-D2":  {"suffix": "u_10m", "shortname": "u10"},
+        "ICON-CH2": {"suffix": "u10m",  "shortname": "U_10M"},
+        "ICON-CH1": {"suffix": "u10m",  "shortname": "U_10M"}
+    },
+    "v10m": {
+        "ECMWF":    {"suffix": "w10m",  "shortname": "V_10M"},
+        "ICON-EU":  {"suffix": "v_10m", "shortname": "v10"},
+        "ICON-D2":  {"suffix": "v_10m", "shortname": "v10"},
+        "ICON-CH2": {"suffix": "v10m",  "shortname": "V_10M"},
+        "ICON-CH1": {"suffix": "v10m",  "shortname": "V_10M"}
+    },
+    "sp": {
+        "ECMWF":    {"suffix": "sp", "shortname": "PS"},
+        "ICON-CH2": {"suffix": "sp", "shortname": "PS"},
+        "ICON-CH1": {"suffix": "sp", "shortname": "PS"}
+    },
+    "cape": {
+        "ECMWF":    {"suffix": "cape", "shortname": "CAPE"},
+        "ICON-CH2": {"suffix": "cape", "shortname": "CAPE_MU"},
+        "ICON-CH1": {"suffix": "cape", "shortname": "CAPE_MU"}
+    },
+    "r700": {
+        "ECMWF": {"suffix": "r700", "shortname": "RELHUM_700"}
+    },
+    "t850": {
+        "ECMWF": {"suffix": "t850", "shortname": "T_850"}
+    },
+    "u850": {
+        "ECMWF": {"suffix": "w850", "shortname": "U_850"}
+    },
+    "v850": {
+        "ECMWF": {"suffix": "w850", "shortname": "V_850"}
+    }
+}
